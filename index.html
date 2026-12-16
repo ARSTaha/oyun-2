@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yılan Oyunu</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <header class="hud">
+      <h1>Yılan Oyunu</h1>
+      <div class="hud-controls">
+        <div class="score-box" aria-live="polite">
+          Puan: <span id="score">0</span>
+        </div>
+        <button id="musicToggle" type="button" class="music-btn">
+          Müziği Kapat
+        </button>
+      </div>
+    </header>
+
+    <div class="board-wrapper">
+      <canvas
+        id="gameCanvas"
+        width="800"
+        height="800"
+        aria-label="Yılan oyunu alanı"
+      ></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <h2 id="overlayTitle">Hazır mısın?</h2>
+          <p id="overlayMessage">Başlamak için bir ok tuşuna basın</p>
+          <p id="overlayScore" class="overlay-score hidden"></p>
+          <p id="overlayHint" class="overlay-hint hidden">
+            Yeniden başlamak için Boşluk tuşuna basın
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <footer class="controls-info">
+      <span><strong>Ok Tuşları:</strong> Yönlendir</span>
+      <span>•</span>
+      <span><strong>Boşluk:</strong> Yeniden Başlat</span>
+    </footer>
+  </main>
+</body>
+</html>
