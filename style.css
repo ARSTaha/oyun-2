@@ -490,6 +490,24 @@ body {
   transform: translateY(0);
 }
 
+.overlay-card.is-gameover .primary-btn {
+  background: linear-gradient(
+    90deg,
+    #ff3b5c,
+    #ff8a00,
+    #ffe600,
+    #00e676,
+    #00b0ff,
+    #7c4dff,
+    #ff3b5c
+  );
+  background-size: 300% 100%;
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
+  box-shadow: 0 8px 28px rgba(255, 59, 92, 0.32), 0 0 18px rgba(0, 176, 255, 0.25);
+  animation: rainbowShift 4s ease-in-out infinite;
+}
+
 .overlay-hint {
   margin-top: 12px;
   font-size: 0.82rem;
@@ -574,6 +592,12 @@ body {
   18% { opacity: 1; transform: translateY(0) scale(1); }
   80% { opacity: 1; transform: translateY(-10px); }
   100% { opacity: 0; transform: translateY(-22px); }
+}
+
+@keyframes rainbowShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
 
 /* ---------------- Mobil / Küçük Ekran Uyumu ---------------- */
